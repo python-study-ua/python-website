@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестування — Основи Python</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Python">
+            <span>Основи <strong>Python</strong></span>
+        </a>
+
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="theory.html">Теоретичні відомості</a>
+            <a href="practice.html">Практичні завдання</a>
+            <a href="test.html" class="active">Тестування</a>
+            <a href="about.html">Про автора</a>
+            <a href="contacts.html">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Тестування</h1>
+            <p>Перевір свої знання з основ Python</p>
+        </section>
+
+        <section class="quiz-container">
+
+            <div class="quiz-intro">
+                <h2>Наскільки добре ти знаєш Python?</h2>
+                <p>
+                    Дай відповідь на 15 запитань.
+                    За кожну правильну відповідь
+                    нараховується один бал.
+                </p>
+            </div>
+
+            <div class="quiz-progress">
+                <p id="quiz-counter">
+                    Запитання 1 з 15
+                </p>
+
+                <div class="quiz-progress-track">
+                    <div id="quiz-progress-fill"></div>
+                </div>
+            </div>
+
+            <div id="quiz-card" class="quiz-card">
+
+                <span class="quiz-label">
+                    ПЕРЕВІРКА ЗНАНЬ
+                </span>
+
+                <h2 id="quiz-question"></h2>
+
+                <pre id="quiz-code" hidden></pre>
+
+                <div id="quiz-options"></div>
+
+                <p id="quiz-feedback" aria-live="polite"></p>
+
+                <div class="quiz-navigation">
+                    <button id="quiz-check">
+                        Перевірити відповідь
+                    </button>
+
+                    <button id="quiz-next" hidden>
+                        Наступне запитання →
+                    </button>
+                </div>
+
+            </div>
+
+            <div id="quiz-result" class="quiz-result" hidden>
+
+                <div class="result-icon">🏆</div>
+
+                <h2>Тестування завершено!</h2>
+
+                <div id="quiz-score"></div>
+
+                <p id="quiz-message"></p>
+
+                <div class="quiz-result-buttons">
+
+                    <button id="quiz-restart">
+                        Пройти тест повторно
+                    </button>
+
+                    <a href="theory.html">
+                        Повторити теорію
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 Основи Python.
+            Навчальний вебсайт КППФК.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

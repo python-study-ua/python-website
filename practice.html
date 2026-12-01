@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практичні завдання — Основи Python</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo.png">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="Python" width="40">
+        Основи <span>Python</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="theory.html">Теоретичні відомості</a>
+        <a href="practice.html" class="active">Практичні завдання</a>
+        <a href="test.html">Тестування</a>
+        <a href="about.html">Про автора</a>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-banner">
+        <h1>Практичні завдання</h1>
+        <p>Закріплюй знання та розвивай навички програмування</p>
+    </section>
+
+    <section class="practice-container">
+
+        <div class="practice-intro">
+            <h2>Від теорії до практики</h2>
+            <p>
+                Виконуй завдання, перевіряй свої відповіді
+                та поступово підвищуй рівень знань Python.
+            </p>
+
+            <div class="practice-progress">
+                Виконано завдань:
+                <strong id="task-progress">0 з 8</strong>
+            </div>
+        </div>
+
+        <div class="practice-filters">
+            <button class="filter-button active" data-level="all">
+                Усі завдання
+            </button>
+            <button class="filter-button" data-level="easy">
+                Початковий
+            </button>
+            <button class="filter-button" data-level="medium">
+                Середній
+            </button>
+            <button class="filter-button" data-level="hard">
+                Підвищений
+            </button>
+        </div>
+
+        <div class="practice-grid">
+
+            <article class="task-card" data-level="easy" data-answer="Привіт, Python!">
+                <span class="task-level easy">Початковий</span>
+                <h2>01. Перша програма</h2>
+                <p>Що виведе на екран цей код?</p>
+
+                <pre><code>print("Привіт, Python!")</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Функція print() виводить текст на екран.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>Привіт, Python!</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="easy" data-answer="15">
+                <span class="task-level easy">Початковий</span>
+                <h2>02. Змінні</h2>
+                <p>Визнач результат виконання програми.</p>
+
+                <pre><code>a = 10
+b = 5
+print(a + b)</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Додай значення двох змінних.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>10 + 5 = 15</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="easy" data-answer="2">
+                <span class="task-level easy">Початковий</span>
+                <h2>03. Оператори</h2>
+                <p>Яким буде результат обчислення?</p>
+
+                <pre><code>print(17 % 5)</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Оператор % визначає остачу від ділення.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>Остача від ділення 17 на 5 дорівнює 2.</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="medium" data-answer="Парне">
+                <span class="task-level medium">Середній</span>
+                <h2>04. Умовні конструкції</h2>
+                <p>Що виведе програма?</p>
+
+                <pre><code>number = 8
+
+if number % 2 == 0:
+    print("Парне")
+else:
+    print("Непарне")</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Перевір, чи ділиться число 8 на 2 без остачі.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>Парне</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="medium" data-answer="10">
+                <span class="task-level medium">Середній</span>
+                <h2>05. Цикли</h2>
+                <p>Визнач кінцеве значення змінної total.</p>
+
+                <pre><code>total = 0
+
+for i in range(1, 5):
+    total += i
+
+print(total)</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Цикл перебирає числа від 1 до 4.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>1 + 2 + 3 + 4 = 10</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="medium" data-answer="20">
+                <span class="task-level medium">Середній</span>
+                <h2>06. Списки та словники</h2>
+                <p>Яке значення буде виведено?</p>
+
+                <pre><code>student = {
+    "name": "Олена",
+    "scores": [10, 20, 30]
+}
+
+print(student["scores"][1])</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Індексація списків починається з нуля.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>Елемент з індексом 1 має значення 20.</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="hard" data-answer="25">
+                <span class="task-level hard">Підвищений</span>
+                <h2>07. Функції</h2>
+                <p>Визнач результат виклику функції.</p>
+
+                <pre><code>def square(number):
+    return number ** 2
+
+print(square(5))</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Оператор ** підносить число до степеня.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>5 × 5 = 25</p>
+                </details>
+            </article>
+
+            <article class="task-card" data-level="hard" data-answer="8">
+                <span class="task-level hard">Підвищений</span>
+                <h2>08. Модулі</h2>
+                <p>Який результат поверне програма?</p>
+
+                <pre><code>import math
+
+number = math.sqrt(64)
+print(int(number))</code></pre>
+
+                <input class="task-answer" type="text" placeholder="Введи відповідь">
+                <button class="check-answer">Перевірити</button>
+                <p class="task-feedback" aria-live="polite"></p>
+
+                <details>
+                    <summary>Показати підказку</summary>
+                    <p>Функція sqrt() обчислює квадратний корінь.</p>
+                </details>
+
+                <details>
+                    <summary>Показати розв'язання</summary>
+                    <p>Квадратний корінь із 64 дорівнює 8.</p>
+                </details>
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 Основи Python.
+        Навчальний вебсайт КППФК.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

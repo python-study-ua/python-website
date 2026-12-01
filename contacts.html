@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Основи Python</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <img src="images/logo.png" alt="Python">
+            <span>Основи <strong>Python</strong></span>
+        </div>
+
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="theory.html">Теоретичні відомості</a>
+            <a href="practice.html">Практичні завдання</a>
+            <a href="test.html">Тестування</a>
+            <a href="about.html">Про автора</a>
+            <a href="contacts.html" class="active">Контакти</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <h1>Контакти</h1>
+            <p>Маєш запитання? Будемо раді зворотному зв'язку!</p>
+        </section>
+
+        <section class="contacts-container">
+
+            <div class="contacts-grid">
+
+                <div class="contact-info">
+
+                    <span class="contact-label">
+                        ЗВ'ЯЗОК З НАМИ
+                    </span>
+
+                    <h2>Залишаймося на зв'язку</h2>
+
+                    <p>
+                        Якщо у тебе виникли запитання щодо
+                        навчальних матеріалів, практичних
+                        завдань або роботи вебсайту,
+                        скористайся формою зворотного зв'язку.
+                    </p>
+
+                    <div class="contact-item">
+                        <h3>Навчальний заклад</h3>
+                        <p>
+                            Київський професійно-педагогічний
+                            фаховий коледж імені Антона Макаренка
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Навчальний проєкт</h3>
+                        <p>Основи Python</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Дисципліна</h3>
+                        <p>Вебтехнології і вебдизайн</p>
+                    </div>
+
+                </div>
+
+                <div class="contact-form-card">
+
+                    <h2>Написати повідомлення</h2>
+
+                    <form id="contact-form">
+
+                        <label for="contact-name">
+                            Твоє ім'я
+                        </label>
+
+                        <input
+                            type="text"
+                            id="contact-name"
+                            placeholder="Введи своє ім'я"
+                            required
+                        >
+
+                        <label for="contact-email">
+                            Електронна пошта
+                        </label>
+
+                        <input
+                            type="email"
+                            id="contact-email"
+                            placeholder="example@email.com"
+                            required
+                        >
+
+                        <label for="contact-topic">
+                            Тема повідомлення
+                        </label>
+
+                        <select id="contact-topic" required>
+                            <option value="">Обери тему</option>
+                            <option>Теоретичні матеріали</option>
+                            <option>Практичні завдання</option>
+                            <option>Тестування</option>
+                            <option>Пропозиції щодо сайту</option>
+                            <option>Інше</option>
+                        </select>
+
+                        <label for="contact-message">
+                            Повідомлення
+                        </label>
+
+                        <textarea
+                            id="contact-message"
+                            rows="5"
+                            placeholder="Напиши своє повідомлення..."
+                            required
+                        ></textarea>
+
+                        <button type="submit">
+                            Перевірити повідомлення →
+                        </button>
+
+                        <p id="contact-feedback" aria-live="polite"></p>
+
+                        <small>
+                            Форма працює в демонстраційному режимі.
+                            Повідомлення не надсилаються.
+                        </small>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 Основи Python.
+            Навчальний вебсайт КППФК.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
